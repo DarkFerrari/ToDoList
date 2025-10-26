@@ -1,13 +1,13 @@
-export default function todo(title, description, dueDate, priority, notes="", checklist=[]) {
+export default class Todo {
 
-return{
-    id: Date.now().toString(),
-    title,
-    description,
-    dueDate,
-    priority,
-    notes,
-    checklist,
-    completed: false,
+constructor(title, description, dueDate, priority, notes="", checklist=[]){
+    this.id= Date.now().toString();
+    this.title = title;
+    this.description = description;
+    this.dueDate = dueDate;
+    this.priority = priority;
+    this.notes = notes;
+    this.checklist = checklist;
+    this.ompleted = false;
 }
 }
